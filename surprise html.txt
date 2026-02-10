@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Marie Angoh ❤️</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Georgia', serif;
+  background: linear-gradient(135deg, #ff758c, #ff7eb3);
+  color: white;
+  text-align: center;
+}
+
+section {
+  padding: 80px 20px;
+}
+
+h1 {
+  font-size: 3em;
+}
+
+h2 {
+  font-weight: normal;
+  margin-bottom: 40px;
+}
+
+.card {
+  background: rgba(255,255,255,0.15);
+  max-width: 800px;
+  margin: auto;
+  padding: 40px;
+  border-radius: 25px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.25);
+}
+
+p {
+  font-size: 1.2em;
+  line-height: 1.7;
+}
+
+.heart {
+  font-size: 3em;
+  animation: beat 1.2s infinite;
+  margin: 20px 0;
+}
+
+@keyframes beat {
+  0%,100%{transform:scale(1)}
+  50%{transform:scale(1.2)}
+}
+
+.timeline {
+  text-align: left;
+}
+
+.timeline div {
+  margin: 25px 0;
+  padding-left: 20px;
+  border-left: 3px solid white;
+}
+
+button {
+  padding: 18px 40px;
+  font-size: 1.1em;
+  border: none;
+  border-radius: 30px;
+  background: white;
+  color: #ff4d6d;
+  cursor: pointer;
+  margin-top: 30px;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+#surprise {
+  display: none;
+  margin-top: 40px;
+  font-size: 1.4em;
+  animation: fade 1.5s forwards;
+}
+
+@keyframes fade {
+  from {opacity:0; transform:translateY(20px)}
+  to {opacity:1; transform:translateY(0)}
+}
+
+.floating-heart {
+  position: fixed;
+  bottom: -10px;
+  font-size: 24px;
+  animation: floatUp 5s linear forwards;
+}
+
+@keyframes floatUp {
+  to {
+    transform: translateY(-110vh);
+    opacity: 0;
+  }
+}
+
+footer {
+  padding: 30px;
+  opacity: 0.8;
+}
+</style>
+</head>
+
+<body>
+
+<section>
+  <h1>Marie Angoh</h1>
+  <h2>Cette page n’existe que pour toi ❤️</h2>
+  <div class="heart">❤️</div>
+</section>
+
+<section>
+  <div class="card">
+    <p>
+      Marie,<br><br>
+      Si tu lis ces mots, c’est parce que tu comptes énormément pour moi.
+      Ce site n’est pas un simple cadeau…  
+      C’est une façon différente de te dire ce que mon cœur ressent.
+    </p>
+  </div>
+</section>
+
+<section>
+  <div class="card timeline">
+    <h2>Pourquoi toi ?</h2>
+
+    <div>✨ Parce que ton sourire calme mes tempêtes</div>
+    <div>✨ Parce que ta présence rend tout plus simple</div>
+    <div>✨ Parce qu’avec toi, je me sens à ma place</div>
+    <div>✨ Parce que je ne veux imaginer l’avenir qu’avec toi</div>
+  </div>
+</section>
+
+<section>
+  <div class="card">
+    <h2>Une dernière chose…</h2>
+    <p>
+      Il y a une promesse que je veux te faire.<br>
+      Clique quand tu es prête ❤️
+    </p>
+
+    <button onclick="showSurprise()">Découvre ma promesse 💌</button>
+
+    <div id="surprise">
+      💖 Marie Angoh 💖<br><br>
+      Je te promets d’être là,<br>
+      de te respecter,<br>
+      de te choisir chaque jour,<br>
+      et de t’aimer encore plus demain qu’aujourd’hui.
+    </div>
+  </div>
+</section>
+
+<footer>
+  Fait avec amour, rien que pour toi 💕
+</footer>
+
+<script>
+function showSurprise() {
+  document.getElementById("surprise").style.display = "block";
+
+  for(let i=0;i<40;i++){
+    let h=document.createElement("div");
+    h.className="floating-heart";
+    h.innerHTML="❤️";
+    h.style.left=Math.random()*100+"vw";
+    h.style.animationDuration=(Math.random()*2+3)+"s";
+    document.body.appendChild(h);
+    setTimeout(()=>h.remove(),6000);
+  }
+}
+</script>
+
+</body>
+</html>
